@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "NNUkjW4z0MBWltYbq5+Gpzj/8ACYNPZM+s9ZFRY68Tg=",
+  "Hash": "nf1ypctWUT3TMXsHeC/Sncqj1lj5RJV7430x8lTAcgg=",
   "Source": "Hethonglaptop_prj2",
   "BasePath": "_content/Hethonglaptop_prj2",
   "Mode": "Default",
@@ -99,6 +99,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\auth.css"
+    },
+    {
+      "Identity": "D:\\K23CNT2_DinhVanHieu_project2\\K23CNT2_NHOM2_DeAn2\\Hethonglaptop_prj2\\Hethonglaptop_prj2\\wwwroot\\css\\checkout.css",
+      "SourceId": "Hethonglaptop_prj2",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\K23CNT2_DinhVanHieu_project2\\K23CNT2_NHOM2_DeAn2\\Hethonglaptop_prj2\\Hethonglaptop_prj2\\wwwroot\\",
+      "BasePath": "_content/Hethonglaptop_prj2",
+      "RelativePath": "css/checkout#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "oi487oiv02",
+      "Integrity": "IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\checkout.css"
     },
     {
       "Identity": "D:\\K23CNT2_DinhVanHieu_project2\\K23CNT2_NHOM2_DeAn2\\Hethonglaptop_prj2\\Hethonglaptop_prj2\\wwwroot\\css\\giohang.css",
@@ -1985,6 +2006,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-2vpD7h4roBs06AhkUly7mbipylxqTRJxJua2BUU3EtY="
+        }
+      ]
+    },
+    {
+      "Route": "css/checkout.css",
+      "AssetFile": "D:\\K23CNT2_DinhVanHieu_project2\\K23CNT2_NHOM2_DeAn2\\Hethonglaptop_prj2\\Hethonglaptop_prj2\\wwwroot\\css\\checkout.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 28 Sep 2025 14:49:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I="
+        }
+      ]
+    },
+    {
+      "Route": "css/checkout.oi487oiv02.css",
+      "AssetFile": "D:\\K23CNT2_DinhVanHieu_project2\\K23CNT2_NHOM2_DeAn2\\Hethonglaptop_prj2\\Hethonglaptop_prj2\\wwwroot\\css\\checkout.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 28 Sep 2025 14:49:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oi487oiv02"
+        },
+        {
+          "Name": "label",
+          "Value": "css/checkout.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I="
         }
       ]
     },

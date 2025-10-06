@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hethonglaptop_prj2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8b2b7e906fb51316528c23fc483760bd39e3576b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7dd84a67ce5d281b947b8fadb04cb2959e5519b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hethonglaptop_prj2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hethonglaptop_prj2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

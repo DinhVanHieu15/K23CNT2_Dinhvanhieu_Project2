@@ -1,5 +1,6 @@
 wwwroot\css\admin.css
 wwwroot\css\auth.css
+wwwroot\css\checkout.css
 wwwroot\css\giohang.css
 wwwroot\css\site.css
 wwwroot\favicon.ico

@@ -249,6 +249,88 @@
       ]
     },
     {
+      "Route": "css/checkout.css",
+      "AssetFile": "css/checkout.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 28 Sep 2025 14:49:00 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I="
+        }
+      ]
+    },
+    {
+      "Route": "css/checkout.oi487oiv02.css",
+      "AssetFile": "css/checkout.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 28 Sep 2025 14:49:00 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oi487oiv02"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IJCGHjXHsO2LvdtvwimkwbyPDIvHzOFT4CPubt1Eq7I="
+        },
+        {
+          "Name": "label",
+          "Value": "css/checkout.css"
+        }
+      ]
+    },
+    {
       "Route": "css/giohang.0ud6ggjn7z.css",
       "AssetFile": "css/giohang.css",
       "Selectors": [],
